@@ -1,0 +1,47 @@
+{
+  "params": {
+    "listing_id": "18648717",
+    "limit": "10"
+  },
+  "response": {
+    "success": true,
+    "data": {
+      "listing_id": "18648717",
+      "total_reviews": 238,
+      "reviews": [
+        {
+          "id": "1803496532493330993",
+          "rating": 5,
+          "comment": "Wonderful place perfect for 1 or 2 people. The location is incredible, trendy shops, cafes and bars right outside. It is very quiet at night as the apartment is tucked away. On the 3rd floor but a small elevator is available. The apartment …",
+          "language": "en",
+          "created_at": "2026-10-24T08:25:40Z",
+          "reviewer_first_name": "Patrick",
+          "highlight": "Stayed a few nights"
+        },
+        {
+          "id": "1798391074154395710",
+          "rating": 5,
+          "comment": "Bruno is a great host with a wonderful space in the Marais! We loved our stay here and being so close to so many awesome shops and restaurants was great. The apartment itself is well outfitted with kitchenware so we did cook a few times and…",
+          "language": "en",
+          "created_at": "2026-10-17T07:22:02Z",
+          "reviewer_first_name": "Rebecca",
+          "highlight": "Stayed a few nights"
+        },
+        {
+          "id": "1789712111277268756",
+          "rating": 5,
+          "comment": "Leuk appartement!",
+          "language": "nl",
+          "created_at": "2026-10-05T07:58:29Z",
+          "reviewer_first_name": "Emile",
+          "highlight": "Stayed a few nights"
+        }
+      ],
+      "has_more": true,
+      "next_offset": 10
+    },
+    "meta": {
+      "endpoint_family": "listing_reviews"
+    }
+  }
+}

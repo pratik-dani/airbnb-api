@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "perceptlayer": {
+      "url": "https://api.perceptlayer.com/mcp",
+      "headers": {
+        "X-API-Key": "sk_live_..."
+      }
+    }
+  }
+}

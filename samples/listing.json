@@ -1,0 +1,80 @@
+{
+  "params": {
+    "listing_id": "18648717",
+    "checkin": "2026-12-12",
+    "checkout": "2026-12-16",
+    "adults": "2"
+  },
+  "response": {
+    "success": true,
+    "data": {
+      "id": "18648717",
+      "url": "https://www.airbnb.com/rooms/18648717",
+      "title": "Entire rental unit in Paris, France",
+      "name": "Your home away from home in the Marais!",
+      "property_type": "apartment",
+      "room_type": "entire_home",
+      "person_capacity": 2,
+      "overview": [
+        "2 guests",
+        "1 bedroom",
+        "1 bed"
+      ],
+      "rating": 4.79,
+      "review_count": 238,
+      "category_ratings": [
+        {
+          "category": "accuracy",
+          "rating": 4.81
+        },
+        {
+          "category": "cleanliness",
+          "rating": 4.8
+        },
+        {
+          "category": "checkin",
+          "rating": 4.84
+        }
+      ],
+      "is_superhost": true,
+      "is_guest_favorite": true,
+      "location": {
+        "subtitle": "Paris, Île-de-France, France",
+        "latitude": 48.8588,
+        "longitude": 2.3591
+      },
+      "amenities": [
+        {
+          "name": "Bathtub",
+          "category": "Bathroom"
+        },
+        {
+          "name": "Hair dryer",
+          "category": "Bathroom"
+        },
+        {
+          "name": "Cleaning products",
+          "category": "Bathroom"
+        }
+      ],
+      "images": [
+        {
+          "url": "https://a0.muscache.com/im/pictures/8b051a56-4df3-4388-9a2b-a357637c0c29.jpg",
+          "caption": "Equipped kitchen"
+        },
+        {
+          "url": "https://a0.muscache.com/im/pictures/9027c023-15fb-42a8-a5cc-5ca5df6407b7.jpg",
+          "caption": "Room and kitchen view from the entrance / view of the bedroom and the kitchen from the entrance"
+        },
+        {
+          "url": "https://a0.muscache.com/im/pictures/6ecd4505-7db1-439d-ad9f-f62b900a7115.jpg",
+          "caption": "Chambre / Bedroom"
+        }
+      ],
+      "description": "Experience the Parisian lifestyle! Bright and calm, this lovely and comfy studio apartment is located in the heart of the historic neighborhood of Le Marais. You will be in the heart of Paris, in a dynamic and trendy neighborhood!\nNew an el…"
+    },
+    "meta": {
+      "endpoint_family": "listing_detail"
+    }
+  }
+}
